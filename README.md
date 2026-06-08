@@ -115,7 +115,7 @@ The plugin uses:
 **Shahbaz Elahi**  
 Full-Stack WordPress Developer | WooCommerce Developer | Shopify Developer | AI Automation Specialist
 
-GitHub: [@shahbaze94](https://github.com/shahbaze94)
+GitHub: [@shahbaz]([https://github.com/shahbax]
 
 ## License
 
