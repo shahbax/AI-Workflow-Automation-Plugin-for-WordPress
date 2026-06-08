@@ -1,0 +1,38 @@
+.aiwa-wrap { margin: 0 20px 0 0; }
+.aiwa-shell { max-width: 1240px; margin: 24px auto; color: #172033; }
+.aiwa-hero { background: linear-gradient(135deg, #111419, #1f2937); color: #fff; border-radius: 20px; padding: 30px; display: flex; justify-content: space-between; gap: 24px; align-items: flex-end; box-shadow: 0 18px 45px rgba(0,0,0,.18); }
+.aiwa-hero h1 { color: #fff; font-size: 34px; margin: 4px 0 10px; }
+.aiwa-hero p { max-width: 760px; color: #d6d9df; font-size: 15px; }
+.aiwa-kicker { color: #f97316 !important; text-transform: uppercase; letter-spacing: .12em; font-size: 12px !important; font-weight: 700; margin: 0; }
+.aiwa-tabs { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.aiwa-tabs button { border: 1px solid rgba(255,255,255,.16); color: #fff; background: rgba(255,255,255,.08); border-radius: 999px; padding: 9px 14px; cursor: pointer; }
+.aiwa-tabs button.active, .aiwa-tabs button:hover { background: #f97316; border-color: #f97316; }
+.aiwa-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 18px; }
+.aiwa-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 18px; padding: 22px; box-shadow: 0 10px 32px rgba(15,23,42,.06); }
+.aiwa-card h2, .aiwa-card h3 { margin-top: 0; color: #111827; }
+.aiwa-span-1 { grid-column: span 1; }
+.aiwa-span-2 { grid-column: span 2; }
+.aiwa-span-3 { grid-column: span 3; }
+.aiwa-stat-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 20px; }
+.aiwa-stat { background: #f8fafc; border: 1px solid #edf2f7; border-radius: 16px; padding: 18px; }
+.aiwa-stat strong { display: block; font-size: 30px; line-height: 1; color: #f97316; }
+.aiwa-stat span { display: block; margin-top: 8px; color: #4b5563; }
+.aiwa-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 14px; }
+.aiwa-notice { margin: 18px 0 0; background: #fff7ed; border-left: 4px solid #f97316; padding: 14px 16px; border-radius: 12px; cursor: pointer; white-space: pre-wrap; }
+.aiwa-field { display: block; margin-bottom: 14px; }
+.aiwa-field span { display: block; font-weight: 700; margin-bottom: 7px; }
+.aiwa-field input, .aiwa-field select, .aiwa-field textarea { width: 100%; max-width: 100%; border: 1px solid #d1d5db; border-radius: 12px; padding: 10px 12px; background: #fff; }
+.aiwa-field textarea { font-family: inherit; }
+.aiwa-check { display: flex; gap: 8px; align-items: center; margin: 10px 0 16px; }
+.aiwa-workflow { border: 1px solid #e5e7eb; border-radius: 16px; padding: 16px; display: flex; justify-content: space-between; gap: 16px; align-items: center; margin-bottom: 12px; }
+.aiwa-workflow p { margin: 5px 0; color: #4b5563; }
+.aiwa-badge { display: inline-flex; font-size: 12px; border-radius: 999px; padding: 3px 10px; background: #e5e7eb; color: #374151; text-transform: uppercase; font-weight: 700; }
+.aiwa-badge.active { background: #dcfce7; color: #166534; }
+.aiwa-badge.paused { background: #fee2e2; color: #991b1b; }
+.aiwa-danger { color: #b91c1c !important; border-color: #fecaca !important; }
+.aiwa-output { background: #111419; color: #f8fafc; border-radius: 16px; padding: 18px; min-height: 260px; white-space: pre-wrap; overflow: auto; }
+.aiwa-table th { font-weight: 700; }
+.aiwa-between { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.aiwa-settings { max-width: 720px; margin-top: 18px; }
+.aiwa-loading { padding: 40px; background: #fff; border-radius: 16px; }
+@media (max-width: 960px) { .aiwa-hero { display: block; } .aiwa-grid { grid-template-columns: 1fr; } .aiwa-span-1, .aiwa-span-2, .aiwa-span-3 { grid-column: span 1; } .aiwa-stat-row { grid-template-columns: 1fr; } }

@@ -1,0 +1,16 @@
+{
+  "name": "ai-workflow-automation-for-wordpress",
+  "version": "1.0.0",
+  "description": "React-based WordPress plugin for AI-powered workflow automation, built by Shahbaz Elahi.",
+  "author": "Shahbaz Elahi",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "start": "wp-scripts start src/index.js --output-path=assets/js",
+    "build": "wp-scripts build src/index.js --output-path=assets/js",
+    "lint:js": "wp-scripts lint-js src",
+    "format": "wp-scripts format"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "latest"
+  }
+}
